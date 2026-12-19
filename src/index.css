@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans:    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --bg:           #f4efe5;
+  --bg-card:      #faf7f1;
+  --bg-dark:      #1a1510;
+  --bg-input:     #eceadf;
+  --header-bg:    rgba(244, 239, 229, 0.94);
+
+  --border:       #d6ceba;
+  --border-light: #e8e2d4;
+  --border-focus: #8b6914;
+
+  --bronze:       #8b6914;
+  --bronze-light: #b8922a;
+  --bronze-pale:  #d4b96a;
+  --bronze-dim:   rgba(139,105,20,0.12);
+
+  --text:         #1a1510;
+  --text-mid:     #48403a;
+  --text-muted:   #887a6a;
+  --text-dim:     #b8ac9c;
+
+  --error:        #9e2a2b;
+  --success:      #2a6640;
+
+  --radius:       2px;
+  --shadow-sm:    0 2px 16px rgba(26,21,16,0.07);
+  --shadow-md:    0 8px 36px rgba(26,21,16,0.11);
+  --shadow-lg:    0 24px 64px rgba(26,21,16,0.16);
+  --transition:   0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+[data-theme="dark"] {
+  --bg:           #0f0d0a;
+  --bg-card:      #181511;
+  --bg-dark:      #070604;
+  --bg-input:     #221d17;
+  --header-bg:    rgba(15, 13, 10, 0.92);
+
+  --border:       #2f2920;
+  --border-light: #241f18;
+  --border-focus: #d4af5a;
+
+  --bronze:       #c9a24b;
+  --bronze-light: #dfb962;
+  --bronze-pale:  #e9cd86;
+  --bronze-dim:   rgba(201,162,75,0.15);
+
+  --text:         #f3ede2;
+  --text-mid:     #cfc6b6;
+  --text-muted:   #9c907e;
+  --text-dim:     #63594b;
+
+  --error:        #e05a5b;
+  --success:      #4ea870;
+
+  --shadow-sm:    0 2px 16px rgba(0,0,0,0.35);
+  --shadow-md:    0 8px 36px rgba(0,0,0,0.48);
+  --shadow-lg:    0 24px 64px rgba(0,0,0,0.65);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); }
+::-webkit-scrollbar-thumb:hover { background: var(--bronze); }
+
+::selection { background: var(--bronze-pale); color: var(--bg-dark); }
